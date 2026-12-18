@@ -1,0 +1,13 @@
+[Unit]
+Description=SGLang PD fleet health watchdog
+After=network.target pm2-ubuntu.service
+Wants=pm2-ubuntu.service
+
+[Service]
+Type=oneshot
+User=ubuntu
+ExecStart=/bin/bash /data/deploy/watchdog.sh
+# Probes are cheap (no inference), so a tight budget is fine.
+TimeoutStartSec=120
+
+# No restart policy needed: the timer drives this.

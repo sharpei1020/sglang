@@ -1,0 +1,9 @@
+# These files run on Linux hosts: keep LF endings so shebangs and systemd
+# units parse. Windows checkouts would otherwise commit CRLF.
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.service text eol=lf
+*.timer text eol=lf
