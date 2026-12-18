@@ -1,0 +1,5 @@
+# Runtime artifacts — never committed.
+api_key.txt
+logs/
+watchdog-state/
+cuda12-compat/
